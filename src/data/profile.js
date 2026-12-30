@@ -29,7 +29,7 @@ const profile = {
     linkedin: "https://www.linkedin.com/in/tasfia-sara-a690571b3/",
   },
 
-  cvUrl: `${import.meta.env.BASE_URL}cv.pdf`,
+  cvUrl: `${import.meta.env.BASE_URL}cv.pdf?v=b130e64a1d57`,
   image: `${import.meta.env.BASE_URL}profile.jpg`,
 };
 
